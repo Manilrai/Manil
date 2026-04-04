@@ -1,12 +1,65 @@
-<h1 align="center">Hi 👋, I'm Manil Rai</h1>
-<h3 align="center">I enjoy developing frontend projects and continuously improving my web development skills. I love learning new tools and technologies, and I’m excited to explore AI and Machine Learning in the future.</h3>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,35:1d4ed8,70:38bdf8,100:22d3ee&height=240&section=header&text=MANIL%20RAI&fontSize=62&fontAlignY=38&animation=fadeIn&fontColor=ffffff&desc=Frontend%20Developer%20|%20UI%2FUX%20Designer%20|%20Future%20AI%2FML&descAlignY=62&descSize=20" width="100%" alt="Manil Rai banner" />
+</div>
 
-- 📫 How to reach me **raeemanil123@gmail.com**
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Frontend+Developer;UI%2FUX+Designer;Learning+Web+Development;Exploring+New+Tools+%26+Technologies;Future+AI%2FML+Engineer" alt="Typing intro" />
+</div>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/manileyyyy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="manileyyyy" height="30" width="40" /></a>
+---
+
+## 👨‍💻 About Me
+I enjoy building **modern, clean, and user-friendly web interfaces** with a strong focus on **frontend development and UI/UX design**.
+
+I love learning new tools, technologies, and frameworks, and I’m excited to explore **AI and Machine Learning in the future**.
+
+- 🎨 UI/UX Designer  
+- 💻 Frontend Developer  
+- 🌐 Learning Web Development  
+- 🚀 Exploring Modern Tools & Technologies  
+- 🤖 Future AI/ML Enthusiast  
+
+---
+
+## 🚀 Tech Stack
+
+### Frontend
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" alt="Frontend skills" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> </a> </p>
+### Design Tools
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=figma,vscode" alt="Design tools" />
+</p>
+
+### Tools
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github" alt="Development tools" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Manilrai&show_icons=true&theme=tokyonight" width="49%" alt="GitHub stats" />
+  <img src="https://streak-stats.demolab.com?user=Manilrai&theme=tokyonight" width="49%" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manilrai&layout=compact&theme=tokyonight" width="49%" alt="Top languages" />
+</p>
+
+---
+
+## 📈 Contribution Graph
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Manilrai&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
+</p>
+
+---
+
+## 📫 Connect With Me
+<p align="center">
+  <a href="https://github.com/Manilrai">GitHub Profile</a>
+</p>
